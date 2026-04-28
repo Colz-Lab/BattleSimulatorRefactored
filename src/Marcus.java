@@ -1,5 +1,6 @@
 public class Marcus extends Creature {
 
+    // Use the parent class to set up the name and health with the super keyword.
     public Marcus(float health) {
         super("Marcus", health);
     }

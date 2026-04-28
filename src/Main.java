@@ -2,8 +2,11 @@ public class Main {
 
     public static void main(String[] args) {
 
-        Creature a = new Arman(120);
-        Creature b = new Hans(120);
+        // Sadly creature must still be manually set, so if their name is not used here then it will be
+        // greyed out.
+
+        Creature a = new Arman(120); // Swap the name to swap characters.
+        Creature b = new Hans(120); // Swap the name to swap characters.
 
         BattleSystem battleSystem = new BattleSystem();
         battleSystem.battle(a, b);
