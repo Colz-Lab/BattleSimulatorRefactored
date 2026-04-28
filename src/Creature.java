@@ -9,6 +9,7 @@ public class Creature {
         this.health = health;
     }
 
+    // Needed Getters
     public float getHealth() {
         return health;
     }
@@ -29,6 +30,7 @@ public class Creature {
         health -= amount;
     }
 
+    // Actions that will be over written in the individual character classes.
     public float heavyAttack() {
         if (Rand.randomInt(0, 10) < 8) {
             setAction(name + " missed!");
@@ -61,6 +63,7 @@ public class Creature {
 
         takeDamage(incomingPower);
     }
+
 
     @Override
     public String toString() {

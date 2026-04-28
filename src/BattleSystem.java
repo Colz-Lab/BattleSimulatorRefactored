@@ -5,6 +5,7 @@ public class BattleSystem {
 
             float attackPower;
 
+            // use random to determine if creature does a heavy or a light attack.
             if (Rand.randomInt(0, 4) == 1) {
                 attackPower = a.heavyAttack();
             }
